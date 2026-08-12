@@ -92,7 +92,7 @@ LineLess consists of three main experiences:
 
               ┌────────────────────────────┐
               │         Staff App          │
-              │   Real-time fulfillment   │
+              │   Real-time fulfillment    │
               └────────────┬───────────────┘
                            │
                       WebSockets
